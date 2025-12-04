@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contaí - Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <nav class="main-nav">
+        <div class="nav-brand">Contaí</div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Dashboard</a></li>
+            <li><a href="#">Extrato</a></li>
+            <li><a href="#">Perfil</a></li>
+        </ul>
+    </nav>
+
+    <main class="dashboard-container">
+        
+        <header class="page-header">
+            <h1>Outubro</h1>
+        </header>
+
+        <div class="dashboard-grid">
+            
+            <section class="finance-summary">
+                
+                <article class="card-balance">
+                    <h2>Saldo atual:</h2>
+                    <p class="amount">R$ 2.400,00</p>
+                </article>
+
+                <div class="mini-cards-wrapper">
+                    <article class="card-income">
+                        <span>Receita</span>
+                        <p>R$ 6.000,00</p>
+                    </article>
+
+                    <article class="card-expense">
+                        <span>Gastos</span>
+                        <p>R$ 3.600,00</p>
+                    </article>
+                </div>
+
+                <div class="action-area">
+                    <button class="btn-primary-custom">Cadastrar receita</button>
+                </div>
+
+            </section>
+
+            <section class="chart-section">
+                <div class="chart-card">
+                    <h3>Gráfico de ganhos</h3>
+                    
+                    <div class="chart-visual">
+                        <div class="chart-bar" data-label="Vendas" style="--height: 35%"></div>
+                        <div class="chart-bar" data-label="Uber" style="--height: 60%"></div>
+                        <div class="chart-bar" data-label="Trabalho CLT" style="--height: 90%"></div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>
